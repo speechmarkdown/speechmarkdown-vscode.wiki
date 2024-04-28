@@ -9,10 +9,10 @@ npm install -g @vscode/vsce
 ```
 2. Log in as WhetstoneTechnologiesInc
 ```
-vsce login WhetstoneTechnologiesInc
+npx @vscode/vsce login WhetstoneTechnologiesInc
 ```
 3. Supply the PAT from Azure Dev Ops with Marketplace publish rights
 4. Publish the package
 ```
-vsce publish
+npx vsce publish
 ```
